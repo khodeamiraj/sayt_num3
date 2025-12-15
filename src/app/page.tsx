@@ -27,6 +27,7 @@ function ProductCard({ product }: { product: typeof allProducts[0] }) {
             fill
             className="object-cover"
             data-ai-hint={product.image.hint}
+            sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, (max-width: 1280px) 33vw, 25vw"
           />
         </div>
       </CardHeader>

@@ -55,7 +55,7 @@ export default function ProductDetailPage() {
                 fill
                 className="object-cover"
                 data-ai-hint={product.image.hint}
-                sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                sizes="(max-width: 768px) 100vw, 50vw"
               />
             </div>
           </CardContent>
