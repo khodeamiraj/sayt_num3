@@ -46,8 +46,8 @@ export default function AdminPage() {
           <CardTitle className="font-headline">مدیریت قیمت محصولات</CardTitle>
         </CardHeader>
         <CardContent>
-          <div className="border rounded-lg">
-            <Table>
+          <div className="border rounded-lg overflow-x-auto">
+            <Table className="min-w-[600px]">
               <TableHeader>
                 <TableRow>
                   <TableHead className="w-[40%]">نام محصول</TableHead>

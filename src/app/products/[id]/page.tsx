@@ -64,7 +64,7 @@ export default function ProductDetailPage() {
       <div className="space-y-6 animate-fade-in-delay">
         <div>
           <h1 className="font-headline text-4xl font-bold text-primary">{product.name}</h1>
-          <p className="text-2xl font-semibold text-accent mt-2">{product.price.toFixed(2)} تومان</p>
+          <p className="text-2xl font-semibold text-accent mt-2">{product.price > 0 ? `${product.price.toFixed(2)} تومان` : 'قیمت روز'}</p>
         </div>
         
         <div className="space-y-3">
