@@ -20,13 +20,13 @@ function CheckoutContent() {
   }
 
   const subtotal = product.price * quantity;
-  const tax = subtotal * 0.08; // 8% tax
+  const tax = subtotal * 0.09; // 9% tax
   const total = subtotal + tax;
 
   return (
     <div className="grid md:grid-cols-2 gap-8 lg:gap-12">
       <div className="md:order-2">
-        <h1 className="font-headline text-3xl font-bold text-primary mb-6">Order Summary</h1>
+        <h1 className="font-headline text-3xl font-bold text-primary mb-6">خلاصه سفارش</h1>
         <Card>
           <CardHeader className="flex flex-row items-center gap-4">
             <Image 
@@ -39,29 +39,29 @@ function CheckoutContent() {
             />
             <div>
               <CardTitle className="font-headline">{product.name}</CardTitle>
-              <p className="text-muted-foreground">Quantity: {quantity}</p>
+              <p className="text-muted-foreground">تعداد: {quantity}</p>
             </div>
           </CardHeader>
           <CardContent>
             <div className="space-y-2 text-sm">
               <div className="flex justify-between">
-                <span>Subtotal</span>
-                <span>${subtotal.toFixed(2)}</span>
+                <span>جمع کل</span>
+                <span>{subtotal.toFixed(2)} تومان</span>
               </div>
               <div className="flex justify-between">
-                <span>Taxes</span>
-                <span>${tax.toFixed(2)}</span>
+                <span>مالیات (۹٪)</span>
+                <span>{tax.toFixed(2)} تومان</span>
               </div>
             </div>
           </CardContent>
           <CardFooter className="flex justify-between font-bold text-lg border-t pt-4">
-            <span>Total</span>
-            <span>${total.toFixed(2)}</span>
+            <span>مبلغ قابل پرداخت</span>
+            <span>{total.toFixed(2)} تومان</span>
           </CardFooter>
         </Card>
       </div>
       <div className="md:order-1">
-        <h1 className="font-headline text-3xl font-bold text-primary mb-6">Shipping Information</h1>
+        <h1 className="font-headline text-3xl font-bold text-primary mb-6">اطلاعات ارسال</h1>
         <CheckoutForm />
       </div>
     </div>

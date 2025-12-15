@@ -36,10 +36,10 @@ function ProductCard({ product }: { product: typeof allProducts[0] }) {
       </CardContent>
       <CardFooter className="p-4 pt-0 flex justify-between items-center">
         <Badge variant="secondary" className="text-base font-bold text-primary">
-          ${product.price.toFixed(2)}
+          {product.price.toFixed(2)} تومان
         </Badge>
         <Button asChild variant="default" className="bg-primary hover:bg-primary/90">
-          <Link href={`/products/${product.id}`}>View Details</Link>
+          <Link href={`/products/${product.id}`}>مشاهده جزئیات</Link>
         </Button>
       </CardFooter>
     </Card>
@@ -61,20 +61,20 @@ export default function Home() {
     <div className="space-y-8">
       <div className="text-center">
         <h1 className="font-headline text-4xl md:text-5xl font-bold tracking-tight text-primary">
-          Find the Right Part, Right Now
+          قطعه مناسب را، همین حالا پیدا کنید
         </h1>
         <p className="mt-2 text-lg text-muted-foreground max-w-2xl mx-auto">
-          Browse our extensive catalog of high-quality auto parts.
+          کاتالوگ گسترده ما از قطعات خودرو با کیفیت بالا را مرور کنید.
         </p>
       </div>
 
       <div className="max-w-xl mx-auto">
         <div className="relative">
-          <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-5 w-5 text-muted-foreground" />
+          <Search className="absolute right-3 top-1/2 -translate-y-1/2 h-5 w-5 text-muted-foreground" />
           <Input
             type="search"
-            placeholder="Search for brake pads, filters, and more..."
-            className="w-full pl-10 h-12 text-base rounded-full shadow-sm"
+            placeholder="جستجو برای لنت ترمز، فیلتر و موارد دیگر..."
+            className="w-full pr-10 h-12 text-base rounded-full shadow-sm"
             value={searchTerm}
             onChange={(e) => setSearchTerm(e.target.value)}
           />
@@ -89,9 +89,9 @@ export default function Home() {
         </div>
       ) : (
         <div className="text-center py-16">
-          <h2 className="font-headline text-2xl font-semibold">No Products Found</h2>
+          <h2 className="font-headline text-2xl font-semibold">محصولی یافت نشد</h2>
           <p className="text-muted-foreground mt-2">
-            Try adjusting your search terms.
+            عبارات جستجوی خود را تغییر دهید.
           </p>
         </div>
       )}

@@ -50,17 +50,17 @@ export default function ProductDetailPage() {
       <div className="space-y-6 animate-fade-in-delay">
         <div>
           <h1 className="font-headline text-4xl font-bold text-primary">{product.name}</h1>
-          <p className="text-2xl font-semibold text-accent mt-2">${product.price.toFixed(2)}</p>
+          <p className="text-2xl font-semibold text-accent mt-2">{product.price.toFixed(2)} تومان</p>
         </div>
         
         <div className="space-y-3">
-          <h2 className="font-headline text-xl font-semibold">Specifications</h2>
+          <h2 className="font-headline text-xl font-semibold">مشخصات</h2>
           <p className="text-muted-foreground">{product.specifications}</p>
         </div>
         
         <div className="space-y-4">
           <div className="flex items-center gap-4">
-            <label htmlFor="quantity" className="font-medium">Quantity</label>
+            <label htmlFor="quantity" className="font-medium">تعداد</label>
             <div className="flex items-center gap-2">
               <Button variant="outline" size="icon" onClick={() => handleQuantityChange(-1)} disabled={quantity <= 1}>
                 <Minus className="h-4 w-4" />
@@ -80,8 +80,8 @@ export default function ProductDetailPage() {
           </div>
           
           <Button onClick={handlePlaceOrder} size="lg" className="w-full bg-accent hover:bg-accent/90 text-accent-foreground">
-            <ShoppingCart className="mr-2 h-5 w-5" />
-            Place Order
+            <ShoppingCart className="ml-2 h-5 w-5" />
+            ثبت سفارش
           </Button>
         </div>
       </div>

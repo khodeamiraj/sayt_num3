@@ -9,17 +9,17 @@ export function AppHeader() {
         <Link href="/" className="flex items-center gap-2">
           <Car className="h-7 w-7 text-primary" />
           <span className="font-headline text-xl font-bold text-primary">
-            Auto Parts eShop
+            فروشگاه قطعات خودرو
           </span>
         </Link>
         <nav className="flex items-center gap-4">
           <Button variant="ghost" asChild>
-            <Link href="/">Home</Link>
+            <Link href="/">خانه</Link>
           </Button>
           <Button variant="ghost" asChild>
             <Link href="/admin" className="flex items-center gap-2">
               <Wrench className="h-4 w-4" />
-              Admin Panel
+              پنل مدیریت
             </Link>
           </Button>
         </nav>

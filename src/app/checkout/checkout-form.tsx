@@ -18,11 +18,11 @@ import { Card, CardContent } from "@/components/ui/card";
 import { useToast } from "@/hooks/use-toast";
 
 const formSchema = z.object({
-  fullName: z.string().min(2, { message: "Full name must be at least 2 characters." }),
-  phone: z.string().min(10, { message: "Please enter a valid phone number." }),
-  address: z.string().min(5, { message: "Please enter a valid address." }),
-  city: z.string().min(2, { message: "Please enter a valid city." }),
-  state: z.string().min(2, { message: "Please enter a valid state." }),
+  fullName: z.string().min(2, { message: "نام و نام خانوادگی باید حداقل ۲ حرف باشد." }),
+  phone: z.string().min(10, { message: "لطفاً یک شماره تلفن معتبر وارد کنید." }),
+  address: z.string().min(5, { message: "لطفاً یک آدرس معتبر وارد کنید." }),
+  city: z.string().min(2, { message: "لطفاً یک شهر معتبر وارد کنید." }),
+  state: z.string().min(2, { message: "لطفاً یک استان معتبر وارد کنید." }),
 });
 
 export function CheckoutForm() {
@@ -43,8 +43,8 @@ export function CheckoutForm() {
   function onSubmit(values: z.infer<typeof formSchema>) {
     console.log("Order submitted:", values);
     toast({
-      title: "Order Submitted!",
-      description: "We are processing your order.",
+      title: "سفارش شما ثبت شد!",
+      description: "سفارش شما در حال پردازش است.",
     });
     router.push("/order-success");
   }
@@ -59,9 +59,9 @@ export function CheckoutForm() {
               name="fullName"
               render={({ field }) => (
                 <FormItem>
-                  <FormLabel>Full Name</FormLabel>
+                  <FormLabel>نام و نام خانوادگی</FormLabel>
                   <FormControl>
-                    <Input placeholder="John Doe" {...field} />
+                    <Input placeholder="مثال: علی رضایی" {...field} />
                   </FormControl>
                   <FormMessage />
                 </FormItem>
@@ -72,9 +72,9 @@ export function CheckoutForm() {
               name="phone"
               render={({ field }) => (
                 <FormItem>
-                  <FormLabel>Phone Number</FormLabel>
+                  <FormLabel>شماره تلفن</FormLabel>
                   <FormControl>
-                    <Input type="tel" placeholder="(123) 456-7890" {...field} />
+                    <Input type="tel" placeholder="۰۹۱۲۳۴۵۶۷۸۹" {...field} />
                   </FormControl>
                   <FormMessage />
                 </FormItem>
@@ -85,9 +85,9 @@ export function CheckoutForm() {
               name="address"
               render={({ field }) => (
                 <FormItem>
-                  <FormLabel>Address</FormLabel>
+                  <FormLabel>آدرس</FormLabel>
                   <FormControl>
-                    <Input placeholder="123 Main St" {...field} />
+                    <Input placeholder="خیابان اصلی، کوچه فرعی، پلاک ۱" {...field} />
                   </FormControl>
                   <FormMessage />
                 </FormItem>
@@ -99,9 +99,9 @@ export function CheckoutForm() {
                 name="city"
                 render={({ field }) => (
                   <FormItem>
-                    <FormLabel>City</FormLabel>
+                    <FormLabel>شهر</FormLabel>
                     <FormControl>
-                      <Input placeholder="Anytown" {...field} />
+                      <Input placeholder="تهران" {...field} />
                     </FormControl>
                     <FormMessage />
                   </FormItem>
@@ -112,9 +112,9 @@ export function CheckoutForm() {
                 name="state"
                 render={({ field }) => (
                   <FormItem>
-                    <FormLabel>State / Province</FormLabel>
+                    <FormLabel>استان</FormLabel>
                     <FormControl>
-                      <Input placeholder="CA" {...field} />
+                      <Input placeholder="تهران" {...field} />
                     </FormControl>
                     <FormMessage />
                   </FormItem>
@@ -122,7 +122,7 @@ export function CheckoutForm() {
               />
             </div>
             <Button type="submit" size="lg" className="w-full bg-accent hover:bg-accent/90 text-accent-foreground">
-              Submit Order
+              ثبت سفارش
             </Button>
           </form>
         </Form>

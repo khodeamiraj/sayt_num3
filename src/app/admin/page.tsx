@@ -33,34 +33,34 @@ export default function AdminPage() {
     // In a real app, this would be an API call to update the product.
     console.log('Saving product:', product);
     toast({
-      title: 'Price Updated',
-      description: `The price for ${product.name} has been set to $${product.price.toFixed(2)}.`,
+      title: 'قیمت به‌روزرسانی شد',
+      description: `قیمت ${product.name} به ${product.price.toFixed(2)} تومان تغییر یافت.`,
     });
   };
 
   return (
     <div className="space-y-6">
-      <h1 className="font-headline text-4xl font-bold text-primary">Admin Panel</h1>
+      <h1 className="font-headline text-4xl font-bold text-primary">پنل مدیریت</h1>
       <Card>
         <CardHeader>
-          <CardTitle className="font-headline">Manage Product Prices</CardTitle>
+          <CardTitle className="font-headline">مدیریت قیمت محصولات</CardTitle>
         </CardHeader>
         <CardContent>
           <div className="border rounded-lg">
             <Table>
               <TableHeader>
                 <TableRow>
-                  <TableHead className="w-[40%]">Product Name</TableHead>
-                  <TableHead>Current Price</TableHead>
-                  <TableHead className="w-[150px]">New Price</TableHead>
-                  <TableHead className="text-right">Action</TableHead>
+                  <TableHead className="w-[40%]">نام محصول</TableHead>
+                  <TableHead>قیمت فعلی</TableHead>
+                  <TableHead className="w-[150px]">قیمت جدید</TableHead>
+                  <TableHead className="text-left">عملیات</TableHead>
                 </TableRow>
               </TableHeader>
               <TableBody>
                 {products.map(product => (
                   <TableRow key={product.id}>
                     <TableCell className="font-medium">{product.name}</TableCell>
-                    <TableCell>${product.price.toFixed(2)}</TableCell>
+                    <TableCell>{product.price.toFixed(2)} تومان</TableCell>
                     <TableCell>
                       <Input
                         type="number"
@@ -70,13 +70,13 @@ export default function AdminPage() {
                         className="w-28"
                       />
                     </TableCell>
-                    <TableCell className="text-right">
+                    <TableCell className="text-left">
                       <Button 
                         size="sm" 
                         onClick={() => handleSaveChanges(product)}
                         className="bg-primary hover:bg-primary/90"
                       >
-                        Save
+                        ذخیره
                       </Button>
                     </TableCell>
                   </TableRow>
