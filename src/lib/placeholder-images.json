@@ -1,3 +1,40 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "brake-pads",
+      "description": "A set of high-performance ceramic brake pads.",
+      "imageUrl": "https://images.unsplash.com/photo-1683811199384-60b7020f9bad?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxicmFrZSUyMHBhZHN8ZW58MHx8fHwxNzY1NzI2MzMwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "brake pads"
+    },
+    {
+      "id": "oil-filter",
+      "description": "A premium oil filter for synthetic oil.",
+      "imageUrl": "https://images.unsplash.com/photo-1727233432251-b254881e01a8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxvaWwlMjBmaWx0ZXJ8ZW58MHx8fHwxNzY1NzA5ODM2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "oil filter"
+    },
+    {
+      "id": "spark-plugs",
+      "description": "A set of 4 iridium spark plugs.",
+      "imageUrl": "https://images.unsplash.com/photo-1710130168142-d2ec07ed8434?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzcGFyayUyMHBsdWdzfGVufDB8fHx8MTc2NTc0MjM0MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "spark plugs"
+    },
+    {
+      "id": "air-filter",
+      "description": "High-flow engine air filter.",
+      "imageUrl": "https://images.unsplash.com/photo-1756575433595-c2f87d10e5f4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxhaXIlMjBmaWx0ZXJ8ZW58MHx8fHwxNzY1NzQyMzQxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "air filter"
+    },
+    {
+      "id": "headlight-bulb",
+      "description": "A pair of H11 halogen headlight bulbs.",
+      "imageUrl": "https://images.unsplash.com/photo-1661291562046-bbda4d3621b0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxoZWFkbGlnaHQlMjBjYXJ8ZW58MHx8fHwxNzY1NzU4NTczfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "headlight car"
+    },
+    {
+      "id": "windshield-wipers",
+      "description": "Set of all-weather windshield wiper blades.",
+      "imageUrl": "https://images.unsplash.com/photo-1592365559088-225c15dc3f10?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx3aXBlciUyMGJsYWRlc3xlbnwwfHx8fDE3NjU3NTg1NzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wiper blades"
+    }
+  ]
 }
