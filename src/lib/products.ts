@@ -253,5 +253,18 @@ export const products: Product[] = [
       alt: 'سیت دود آمیکو مدل 1942',
       hint: 'valve seat',
     },
+  },
+  {
+    id: 'amico-1929-valve-seat',
+    name: 'سیت آمیکو مدل 1929',
+    specifications: 'کد: اورسایز، قطر خارجی: ۳۴/۵۰، قطر داخلی: ۲۷/۸، ارتفاع: ۶/۸۰',
+    price: 89600,
+    image: {
+      src: 'https://picsum.photos/seed/124/600/400',
+      alt: 'سیت آمیکو مدل 1929',
+      hint: 'valve seat',
+    },
   }
 ];
+
+    
