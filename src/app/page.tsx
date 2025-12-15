@@ -36,7 +36,7 @@ function ProductCard({ product }: { product: typeof allProducts[0] }) {
       </CardContent>
       <CardFooter className="p-4 pt-0 flex justify-between items-center">
         <Badge variant="secondary" className="text-base font-bold text-primary">
-          {product.price.toFixed(2)} تومان
+          {product.price > 0 ? `${product.price.toFixed(2)} تومان` : 'قیمت روز'}
         </Badge>
         <Button asChild variant="default" className="bg-primary hover:bg-primary/90">
           <Link href={`/products/${product.id}`}>مشاهده جزئیات</Link>
@@ -73,7 +73,7 @@ export default function Home() {
           <Search className="absolute right-3 top-1/2 -translate-y-1/2 h-5 w-5 text-muted-foreground" />
           <Input
             type="search"
-            placeholder="جستجو برای لنت ترمز، فیلتر و موارد دیگر..."
+            placeholder="جستجو برای سیت، گیت، سرسیلندر و موارد دیگر..."
             className="w-full pr-10 h-12 text-base rounded-full shadow-sm"
             value={searchTerm}
             onChange={(e) => setSearchTerm(e.target.value)}
